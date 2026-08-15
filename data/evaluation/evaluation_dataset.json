@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q01",
+    "question": "Which supplier had the highest spend in Q1 FY2025-26?",
+    "answer": "Shenzhen Rui Electronics had the highest spend at ₹21.9 crore.",
+    "source": "Meridian_Supply_Chain_Review_Q1_FY2025-26.pdf",
+    "page": 1
+  },
+  {
+    "id": "q02",
+    "question": "What are the standard payment terms under the Meridian procurement policy?",
+    "answer": "Standard payment terms are 60 days from the date of goods receipt.",
+    "source": "Meridian_Procurement_Policy_Handbook_v4.2.pdf",
+    "page": 3
+  },
+  {
+    "id": "q03",
+    "question": "What early payment discount is allowed under the procurement policy?",
+    "answer": "A 1.5% early payment discount may be offered for payment within 15 days, at the discretion of Finance.",
+    "source": "Meridian_Procurement_Policy_Handbook_v4.2.pdf",
+    "page": 3
+  },
+  {
+    "id": "q04",
+    "question": "What payment term applies to suppliers registered as micro or small enterprises?",
+    "answer": "Micro or small enterprises are paid within 45 days in accordance with statutory requirements.",
+    "source": "Meridian_Procurement_Policy_Handbook_v4.2.pdf",
+    "page": 3
+  },
+  {
+    "id": "q05",
+    "question": "What approval is required for deviation from standard payment terms?",
+    "answer": "Any deviation from standard payment terms requires joint approval from the Head of Procurement and the Head of Finance.",
+    "source": "Meridian_Procurement_Policy_Handbook_v4.2.pdf",
+    "page": 3
+  },
+  {
+    "id": "q06",
+    "question": "What was the total procurement spend in Q1 FY2025-26?",
+    "answer": "Total procurement spend was ₹81.6 crore.",
+    "source": "Meridian_Supply_Chain_Review_Q1_FY2025-26.pdf",
+    "page": 1
+  },
+  {
+    "id": "q07",
+    "question": "What was the average on-time delivery across the supplier base?",
+    "answer": "Average on-time delivery was 88.4%.",
+    "source": "Meridian_Supply_Chain_Review_Q1_FY2025-26.pdf",
+    "page": 1
+  },
+  {
+    "id": "q08",
+    "question": "What was the target for on-time delivery?",
+    "answer": "The target for on-time delivery was 95%.",
+    "source": "Meridian_Supply_Chain_Review_Q1_FY2025-26.pdf",
+    "page": 1
+  },
+  {
+    "id": "q09",
+    "question": "How many line-stoppage events occurred during the quarter?",
+    "answer": "Seven line-stoppage events were recorded.",
+    "source": "Meridian_Supply_Chain_Review_Q1_FY2025-26.pdf",
+    "page": 1
+  },
+  {
+    "id": "q10",
+    "question": "Which supplier was responsible for the delayed microcontroller shipments?",
+    "answer": "Shenzhen Rui Electronics was responsible for the delayed microcontroller shipments.",
+    "source": "Meridian_Supply_Chain_Review_Q1_FY2025-26.pdf",
+    "page": 1
+  },
+  {
+    "id": "q11",
+    "question": "How much production downtime resulted from the line-stoppage events?",
+    "answer": "The line-stoppage events resulted in 41 hours of production downtime.",
+    "source": "Meridian_Supply_Chain_Review_Q1_FY2025-26.pdf",
+    "page": 1
+  },
+  {
+    "id": "q12",
+    "question": "What was the estimated lost output caused by the line-stoppage events?",
+    "answer": "The estimated lost output was ₹1.9 crore.",
+    "source": "Meridian_Supply_Chain_Review_Q1_FY2025-26.pdf",
+    "page": 1
+  },
+  {
+    "id": "q13",
+    "question": "Which supplier had the worst on-time delivery performance?",
+    "answer": "Shenzhen Rui Electronics had the worst delivery performance at 79.5%.",
+    "source": "Meridian_Supply_Chain_Review_Q1_FY2025-26.pdf",
+    "page": 1
+  },
+  {
+    "id": "q14",
+    "question": "What was the incoming quality performance against the target?",
+    "answer": "Incoming quality deteriorated to 480 defects per million parts against a target of 250.",
+    "source": "Meridian_Supply_Chain_Review_Q1_FY2025-26.pdf",
+    "page": 1
+  },
+  {
+    "id": "q15",
+    "question": "Which suppliers accounted for 86% of incoming defects by count?",
+    "answer": "Kaveri Metals and Trident Circuit Boards accounted for 86% of incoming defects by count.",
+    "source": "Meridian_Supply_Chain_Review_Q1_FY2025-26.pdf",
+    "page": 2
+  },
+  {
+    "id": "q16",
+    "question": "What PPM level did Kaveri Metals record?",
+    "answer": "Kaveri Metals recorded 1,150 PPM.",
+    "source": "Meridian_Supply_Chain_Review_Q1_FY2025-26.pdf",
+    "page": 2
+  },
+  {
+    "id": "q17",
+    "question": "What PPM level did Trident Circuit Boards record?",
+    "answer": "Trident Circuit Boards recorded 640 PPM.",
+    "source": "Meridian_Supply_Chain_Review_Q1_FY2025-26.pdf",
+    "page": 2
+  },
+  {
+    "id": "q18",
+    "question": "What is the minimum quality system audit score required for supplier onboarding?",
+    "answer": "A minimum quality system audit score of 75 out of 100 is required.",
+    "source": "Meridian_Procurement_Policy_Handbook_v4.2.pdf",
+    "page": 1
+  },
+  {
+    "id": "q19",
+    "question": "What is the maximum value permitted for an emergency purchase?",
+    "answer": "The value is capped at ₹25 lakh per event.",
+    "source": "Meridian_Procurement_Policy_Handbook_v4.2.pdf",
+    "page": 3
+  },
+  {
+    "id": "q20",
+    "question": "When is an emergency purchase permitted?",
+    "answer": "An emergency purchase is permitted when a production line stoppage is likely within 72 hours and no approved supplier can meet the requirement.",
+    "source": "Meridian_Procurement_Policy_Handbook_v4.2.pdf",
+    "page": 3
+  }
+]
